@@ -9,3 +9,5 @@ errro teste 3 nao deu certo
 teste da pasta clone
 
 teste 2 da pasta clone
+
+teste deu certo
